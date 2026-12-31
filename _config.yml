@@ -33,14 +33,14 @@ color:
 # Footer settings
 footer:
   copyright: Joyce Khristina
-  location: Florida
+  location: 
   social: Around the Web
   credits: Credits
 
 # Social networks usernames (many more available: google-plus, flickr, dribbble, pinterest, instagram, tumblr, linkedin, etc.)
 social:
   - title: linkedin
-    url: www.linkedin.com/in/khristina-joyce-a7b441103
+    url: https://www.linkedin.com/in/khrissy-j/
   - title: github
     url: https://github.com/khrissy-j
 
@@ -49,7 +49,7 @@ email:
   email-url: mailto:khristinanoellej@gmail.com
 
 # Postal address (add as many lines as necessary)
-location: Davenport 
+location: Davenport, Florida 
   - line:
 
 # Credits content
